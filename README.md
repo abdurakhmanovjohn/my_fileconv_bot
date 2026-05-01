@@ -16,12 +16,3 @@ A cloud-deployed Telegram bot that converts files between common formats.
 
 ## Live Bot
 👉 https://t.me/my_fileconv_bot
-
-## Local Setup
-\`\`\`bash
-git clone https://github.com/YOUR_USERNAME/telegram-converter-bot
-cd telegram-converter-bot
-pip install -r requirements.txt
-export BOT_TOKEN
-python bot.py
-\`\`\`
